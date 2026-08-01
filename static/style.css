@@ -1,0 +1,19 @@
+.base-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100vw;
+    height: 15vh;
+
+    background-color: #700000;
+}
+
+.page-title {
+    color: #ffc6c9;
+
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
